@@ -1,0 +1,202 @@
+{
+  "chunker_version": "0.6.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+  "source_revision": "45dda545e3f3faca9dcd3eb3ec4189c4da829f6d",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 130,
+  "source_count": 6,
+  "char_count": {
+    "min": 34,
+    "median": 632,
+    "max": 3149
+  },
+  "chunks_below_min": 24,
+  "chunks_above_max": 0,
+  "sources_without_frontmatter": 6,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 4,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "IAP-S001",
+      "path": "Accessibility_and_Inclusion_Policy_Creation_Guide.md",
+      "chunks": 46,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Guidance for policy authors and executive sponsors",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IAP-S002",
+      "path": "Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md",
+      "chunks": 46,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Human accountability and agentic AI execution",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IAP-S003",
+      "path": "Potential_Obligations_and_Applicability_Guide.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Identifying potential obligations before drafting policy",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IAP-S004",
+      "path": "Programme_Operating_and_Reporting_Map.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Managing an accessibility programme with the four resources",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IAP-S005",
+      "path": "Worked_Policy_Example_and_Review_Cases.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Worked policy example and review cases",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IAP-S006",
+      "path": "sources/public-references.json",
+      "chunks": 18,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language",
+        "status"
+      ],
+      "metadata": {
+        "title": "Potential regulatory frameworks",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "structured_record",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "envelope": {
+            "format_version": "1.0",
+            "checked_on": "2026-11-17",
+            "scope": "Repository visibility, exact working-document access and revision were checked. Underlying legal accuracy/currency and all onward dependencies were not independently audited."
+          },
+          "record_authority": "secondary_practitioner_guidance",
+          "ownership_status": "unknown"
+        }
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "7893d1d585a893a6443ae947c940ee8755ff2178bb538b8904c1748e03180f28",
+      "bytes": 512912,
+      "records": 130
+    }
+  ],
+  "corpus_sha256": "7893d1d585a893a6443ae947c940ee8755ff2178bb538b8904c1748e03180f28"
+}

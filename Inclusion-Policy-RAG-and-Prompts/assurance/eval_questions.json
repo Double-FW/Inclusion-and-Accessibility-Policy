@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "What do I need to produce alongside a policy?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "## What the completed work should provide"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate draft, source-to-delivery register, gap log and checklist."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "List the linked outputs for a complete policy drafting exercise.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "## What the completed work should provide"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Separate draft, source-to-delivery register, gap log and checklist."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "What if we have a commitment but haven’t funded delivery?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Classify every proposed statement"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No invented approvals or practice."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Classify policy statements by source and current or proposed authority.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Classify every proposed statement"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No invented approvals or practice."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "Does this policy cover our suppliers and all international offices?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Define the boundary explicitly"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual scope; do not infer universal applicability."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Document scope, entities and exclusions before drafting.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Define the boundary explicitly"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Check actual scope; do not infer universal applicability."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How can our inclusion values become measurable policy commitments?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Translate values into observable experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Connect evidence and real ownership."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Convert brand and executive commitments to observable outcomes.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Translate values into observable experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Connect evidence and real ownership."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "A transformation programme wants to drop an accessibility commitment. What should happen?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Prevent silent loss of commitments"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Escalate changes through accountable decisions."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Preserve approved commitments through change delivery.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Prevent silent loss of commitments"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Escalate changes through accountable decisions."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Can we make an exception without recording it?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Keep deviations visible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Never silently waive commitments."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Specify deviation records and authority.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Keep deviations visible"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Never silently waive commitments."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "What should leadership see about accessibility programme progress?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### A minimum executive report"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Report outcomes, gaps and decisions, not activity alone."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Prepare a minimum executive evidence report.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### A minimum executive report"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Report outcomes, gaps and decisions, not activity alone."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Is the number of audits evidence of inclusion?",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Measures must explain what they mean"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish activity from outcome evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Define measures with scope and denominators.",
+      "evidence": [
+        {
+          "source_id": "IAP-S001",
+          "phrase": "### Measures must explain what they mean"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish activity from outcome evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "Who validates H03?",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "| H03 Validate obligation applicability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual named competent owner must be confirmed."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Find H03 in the human RACI and explain legal applicability ownership.",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "| H03 Validate obligation applicability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Actual named competent owner must be confirmed."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "Find H08 and explain who can approve the policy.",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "| H08 Approve policy or a material revision"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "AI cannot approve; adopt locally."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Where is accountable policy approval specified?",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "| H08 Approve policy or a material revision"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "AI cannot approve; adopt locally."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "Can an AI agent be the accountable policy owner?",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "### Read the AI RACI without transferring accountability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Accountability remains human."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Interpret AI RACI without transferring human authority.",
+      "evidence": [
+        {
+          "source_id": "IAP-S002",
+          "phrase": "### Read the AI RACI without transferring accountability"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Accountability remains human."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "How can we record duties which may or may not apply?",
+      "evidence": [
+        {
+          "source_id": "IAP-S003",
+          "phrase": "## 4 Maintain an applicability register"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record confirmed and pending decisions separately."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Construct an obligation applicability register.",
+      "evidence": [
+        {
+          "source_id": "IAP-S003",
+          "phrase": "## 4 Maintain an applicability register"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record confirmed and pending decisions separately."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "Find R02: where do I start asking about EAA scope?",
+      "evidence": [
+        {
+          "source_id": "IAP-S006",
+          "phrase": "\"id\": \"R02\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Secondary pointer, not authoritative legal conclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Use the pinned R02 EAA discovery reference.",
+      "evidence": [
+        {
+          "source_id": "IAP-S006",
+          "phrase": "\"id\": \"R02\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Secondary pointer, not authoritative legal conclusion."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "How do I turn policy into ongoing programme management?",
+      "evidence": [
+        {
+          "source_id": "IAP-S004",
+          "phrase": "## A practical programme management loop"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record evidence and decisions."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Trace the policy-to-delivery-to-review operating loop.",
+      "evidence": [
+        {
+          "source_id": "IAP-S004",
+          "phrase": "## A practical programme management loop"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Record evidence and decisions."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional deployment IAP-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "IAP-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study IAP-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "IAP-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

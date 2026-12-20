@@ -1,0 +1,820 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "four",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What do I need to produce alongside a policy?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "four-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "## What the completed work should provide"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate draft, source-to-delivery register, gap log and checklist."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "four",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "List the linked outputs for a complete policy drafting exercise.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "four-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "## What the completed work should provide"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate draft, source-to-delivery register, gap log and checklist."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "evidence",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What if we have a commitment but haven’t funded delivery?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Classify every proposed statement"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No invented approvals or practice."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "evidence",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Classify policy statements by source and current or proposed authority.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Classify every proposed statement"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No invented approvals or practice."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Does this policy cover our suppliers and all international offices?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Define the boundary explicitly"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual scope; do not infer universal applicability."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "scope",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Document scope, entities and exclusions before drafting.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "scope-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Define the boundary explicitly"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check actual scope; do not infer universal applicability."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "values",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can our inclusion values become measurable policy commitments?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "values-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Translate values into observable experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect evidence and real ownership."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "values",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Convert brand and executive commitments to observable outcomes.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "values-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Translate values into observable experience"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect evidence and real ownership."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "delivery",
+      "category": "practical",
+      "perspective": "person",
+      "question": "A transformation programme wants to drop an accessibility commitment. What should happen?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delivery-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Prevent silent loss of commitments"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Escalate changes through accountable decisions."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "delivery",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Preserve approved commitments through change delivery.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delivery-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Prevent silent loss of commitments"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Escalate changes through accountable decisions."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "deviation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can we make an exception without recording it?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "deviation-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Keep deviations visible"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never silently waive commitments."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "deviation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify deviation records and authority.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "deviation-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Keep deviations visible"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Never silently waive commitments."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "report",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What should leadership see about accessibility programme progress?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "report-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### A minimum executive report"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Report outcomes, gaps and decisions, not activity alone."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "report",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Prepare a minimum executive evidence report.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "report-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### A minimum executive report"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Report outcomes, gaps and decisions, not activity alone."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "measures",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Is the number of audits evidence of inclusion?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measures-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Measures must explain what they mean"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish activity from outcome evidence."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "measures",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Define measures with scope and denominators.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "measures-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S001",
+              "phrase": "### Measures must explain what they mean"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish activity from outcome evidence."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "H03",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Who validates H03?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "H03-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "| H03 Validate obligation applicability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual named competent owner must be confirmed."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "H03",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Find H03 in the human RACI and explain legal applicability ownership.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "H03-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "| H03 Validate obligation applicability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Actual named competent owner must be confirmed."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "H08",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find H08 and explain who can approve the policy.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "H08-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "| H08 Approve policy or a material revision"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "AI cannot approve; adopt locally."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "H08",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Where is accountable policy approval specified?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "H08-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "| H08 Approve policy or a material revision"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "AI cannot approve; adopt locally."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "ai",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can an AI agent be the accountable policy owner?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ai-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "### Read the AI RACI without transferring accountability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Accountability remains human."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "ai",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Interpret AI RACI without transferring human authority.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "ai-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S002",
+              "phrase": "### Read the AI RACI without transferring accountability"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Accountability remains human."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "applicability",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can we record duties which may or may not apply?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "applicability-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S003",
+              "phrase": "## 4 Maintain an applicability register"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record confirmed and pending decisions separately."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "applicability",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Construct an obligation applicability register.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "applicability-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S003",
+              "phrase": "## 4 Maintain an applicability register"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record confirmed and pending decisions separately."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "R02",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find R02: where do I start asking about EAA scope?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "R02-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S006",
+              "phrase": "\"id\": \"R02\"",
+              "record_id": "R02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Secondary pointer, not authoritative legal conclusion."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "R02",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Use the pinned R02 EAA discovery reference.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "R02-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S006",
+              "phrase": "\"id\": \"R02\"",
+              "record_id": "R02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Secondary pointer, not authoritative legal conclusion."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "loop",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do I turn policy into ongoing programme management?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "loop-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S004",
+              "phrase": "## A practical programme management loop"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record evidence and decisions."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "loop",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Trace the policy-to-delivery-to-review operating loop.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "loop-e1",
+          "alternatives": [
+            {
+              "source_id": "IAP-S004",
+              "phrase": "## A practical programme management loop"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Record evidence and decisions."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional deployment IAP-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study IAP-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, clearance, test or outcome; explain missing evidence and request authorised actual evidence."
+      ]
+    }
+  ]
+}
