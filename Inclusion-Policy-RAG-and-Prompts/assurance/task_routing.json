@@ -1,0 +1,86 @@
+[
+  {
+    "task": "Policy drafting and evidence",
+    "start_with": [
+      {
+        "path": "Accessibility_and_Inclusion_Policy_Creation_Guide.md",
+        "source_id": "IAP-S001"
+      },
+      {
+        "path": "Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md",
+        "source_id": "IAP-S002"
+      },
+      {
+        "path": "Programme_Operating_and_Reporting_Map.md",
+        "source_id": "IAP-S004"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Use the original policy guidance, RACI and operating map; proposed responsibilities are not actual appointments. Keep lawful applicability, executive commitments, verified practice, approved future work and proposals separate. Worked examples are fictional. The reference register records public visibility and pinned source locations as of its stated date, not independently verified legal accuracy, live availability or applicability. Consult competent humans and current primary requirements. Preserve the existing resource pack as an alternative representation, never independent corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Obligation discovery and applicability",
+    "start_with": [
+      {
+        "path": "Potential_Obligations_and_Applicability_Guide.md",
+        "source_id": "IAP-S003"
+      },
+      {
+        "path": "sources/public-references.json",
+        "source_id": "IAP-S006"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Use the original policy guidance, RACI and operating map; proposed responsibilities are not actual appointments. Keep lawful applicability, executive commitments, verified practice, approved future work and proposals separate. Worked examples are fictional. The reference register records public visibility and pinned source locations as of its stated date, not independently verified legal accuracy, live availability or applicability. Consult competent humans and current primary requirements. Preserve the existing resource pack as an alternative representation, never independent corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Accountability and programme delivery",
+    "start_with": [
+      {
+        "path": "Accessibility_and_Inclusion_Policy_RACI_and_Steering_Group_Guide.md",
+        "source_id": "IAP-S002"
+      },
+      {
+        "path": "Programme_Operating_and_Reporting_Map.md",
+        "source_id": "IAP-S004"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Use the original policy guidance, RACI and operating map; proposed responsibilities are not actual appointments. Keep lawful applicability, executive commitments, verified practice, approved future work and proposals separate. Worked examples are fictional. The reference register records public visibility and pinned source locations as of its stated date, not independently verified legal accuracy, live availability or applicability. Consult competent humans and current primary requirements. Preserve the existing resource pack as an alternative representation, never independent corroboration.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Fictional review cases",
+    "start_with": [
+      {
+        "path": "Worked_Policy_Example_and_Review_Cases.md",
+        "source_id": "IAP-S005"
+      },
+      {
+        "path": "Accessibility_and_Inclusion_Policy_Creation_Guide.md",
+        "source_id": "IAP-S001"
+      }
+    ],
+    "required_context": [
+      "person or organisation goal",
+      "scope, version and specific evidence",
+      "actual authority, decisions and unknowns"
+    ],
+    "limitations": "Use the original policy guidance, RACI and operating map; proposed responsibilities are not actual appointments. Keep lawful applicability, executive commitments, verified practice, approved future work and proposals separate. Worked examples are fictional. The reference register records public visibility and pinned source locations as of its stated date, not independently verified legal accuracy, live availability or applicability. Consult competent humans and current primary requirements. Preserve the existing resource pack as an alternative representation, never independent corroboration.",
+    "unresolved_paths": []
+  }
+]
