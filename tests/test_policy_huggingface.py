@@ -237,11 +237,11 @@ class PolicySyncTests(unittest.TestCase):
         path.write_text(''.join(lines))
         self.assertTrue(any('human accountable owner' in e for e in check_repository.check(target)['errors']))
 
-    def test_stale_source_copy_is_detected(self):
+    def test_stale_source_hash_is_detected(self):
         import check_repository
         target=self.base/'contract';shutil.copytree(ROOT,target,ignore=shutil.ignore_patterns('.git','__pycache__'))
-        p=target/'Inclusion-Policy-RAG-and-Prompts/Sources/AGENTS.md';p.write_text('Old governance')
-        self.assertTrue(any('Stale source copy/hash' in e for e in check_repository.check(target)['errors']))
+        p=target/'AGENTS.md';p.write_text('Old governance')
+        self.assertTrue(any('Stale source hash' in e for e in check_repository.check(target)['errors']))
 
     def test_optional_material_does_not_prevent_independent_drafting(self):
         prompt=(ROOT/'Policy-Generation-Prompt.md').read_text()
@@ -264,20 +264,30 @@ class PolicySyncTests(unittest.TestCase):
         self.assertNotIn('if',w['jobs']['publish']['steps'][-1])
 
 
+    def test_rebuild_uses_root_sources_without_reintroducing_copies(self):
+        from rebuild_resource_pack import rebuild
+        target=self.base/'rebuild';shutil.copytree(ROOT,target,ignore=shutil.ignore_patterns('.git','__pycache__'))
+        pack=target/'Inclusion-Policy-RAG-and-Prompts'
+        files=['RAG_Reference.md','Source_Coverage.md','source-manifest.json','README.md']
+        before={name:(pack/name).read_bytes() for name in files}
+        rebuild(target)
+        self.assertEqual(before,{name:(pack/name).read_bytes() for name in files})
+        self.assertFalse((pack/'Sources').exists())
+
     def test_broken_compiled_navigation_is_detected(self):
         import check_repository
         target=self.base/'compiled-navigation';shutil.copytree(ROOT,target,ignore=shutil.ignore_patterns('.git','__pycache__'))
         path=target/'Inclusion-Policy-RAG-and-Prompts/RAG_Reference.md'
-        text=path.read_text();self.assertIn('Sources/Policy-Generation-Prompt.md',text)
-        path.write_text(text.replace('Sources/Policy-Generation-Prompt.md','Sources/missing-policy-prompt.md',1))
+        text=path.read_text();self.assertIn('../Policy-Generation-Prompt.md',text)
+        path.write_text(text.replace('../Policy-Generation-Prompt.md','../missing-policy-prompt.md',1))
         self.assertTrue(any('Local link:' in e for e in check_repository.check(target)['errors']))
 
     def test_compiled_navigation_keeps_fenced_examples_and_source_local_anchors(self):
         from rebuild_resource_pack import compiled_body
         source='[Guide](../guide.md)\n```md\n[Example](keep.md)\n```\n[Part](#scope)\n'
         compiled=compiled_body('docs/source.md',source)
-        self.assertIn('[Guide](<Sources/guide.md>)',compiled)
+        self.assertIn('[Guide](<../guide.md>)',compiled)
         self.assertIn('[Example](keep.md)',compiled)
-        self.assertIn('[Part](<Sources/docs/source.md#scope>)',compiled)
+        self.assertIn('[Part](<../docs/source.md#scope>)',compiled)
 
 if __name__=='__main__':unittest.main()

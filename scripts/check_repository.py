@@ -29,7 +29,7 @@ def check(root=ROOT):
         if any(x in text for x in ['chatgpt.com/library','account_id=','file_id=libfile_']):errors.append('Private access metadata: '+name)
         if p.suffix!='.md':continue
         if text.count('```')%2:errors.append('Unbalanced fence: '+name)
-        # Compiled reader links now resolve to exact copies and are checked too.
+        # Compiled reader links now resolve to maintained originals and are checked too.
         for raw in re.findall(r'(?<!!)\[[^\]]*\]\(([^)]+)\)',text):
             u=urllib.parse.urlsplit(raw.strip('<>'))
             if u.scheme or u.netloc:continue
@@ -56,10 +56,11 @@ def check(root=ROOT):
             if a not in {'ES','PO','LR','EV','BO','AG','PL'}:errors.append('Exactly one human accountable owner required: '+line[:80])
     pack=root/'Inclusion-Policy-RAG-and-Prompts';manifest=json.loads((pack/'source-manifest.json').read_text())
     if {x['path'] for x in manifest['files']}!=set(cfg['files']+cfg['supporting_files']+['LICENSE']):errors.append('Pack inventory differs from approved sources')
+    if (pack/'Sources').exists():errors.append('Redundant source-copy directory reintroduced')
     rag=(pack/'RAG_Reference.md').read_text()
     for row in manifest['files']:
-        data=(root/row['path']).read_bytes();copied=(pack/'Sources'/row['path']).read_bytes()
-        if data!=copied or hashlib.sha256(data).hexdigest()!=row['sha256'] or len(data)!=row['bytes']:errors.append('Stale source copy/hash: '+row['path'])
+        data=(root/row['path']).read_bytes()
+        if hashlib.sha256(data).hexdigest()!=row['sha256'] or len(data)!=row['bytes']:errors.append('Stale source hash: '+row['path'])
         if hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()!=row['git_blob_sha']:errors.append('Stale source blob: '+row['path'])
         if compiled_body(row['path'],data.decode()) not in rag:errors.append('Compiled source incomplete: '+row['path'])
     return {'status':'passed' if not errors else 'failed','errors':errors,'public_working_references':len(refs),
